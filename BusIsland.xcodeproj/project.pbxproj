@@ -1,0 +1,596 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		34FD13D9E7BCA8A1C82A8C20 /* Shared/BusActivityAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0772FD0BB0F53CB1168DB6B9 /* Shared/BusActivityAttributes.swift */; };
+		47B6E1EE393D097953710B4C /* App/Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7953575E987C8F2F60E968AA /* App/Theme.swift */; };
+		5395B6E00F70378A4506B9BB /* App/AddTrackView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4F2435CC7765FBB21323B2A6 /* App/AddTrackView.swift */; };
+		5CF267B0D7DFB1EE7430B58C /* App/SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E56E49BA23317991582BFD23 /* App/SettingsView.swift */; };
+		6230555872F64DB56EFC1BED /* Shared/BusActivityAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0772FD0BB0F53CB1168DB6B9 /* Shared/BusActivityAttributes.swift */; };
+		6720FF45F2029613BAC093E2 /* Sources/TransitCore/Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A6E00CEB376EDF0C194A985 /* Sources/TransitCore/Models.swift */; };
+		68F71896762B050C6CC3985B /* Sources/TransitCore/ArrivalEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 474FE9671D536A4638AFA62E /* Sources/TransitCore/ArrivalEngine.swift */; };
+		7508613C07D329ACF1C6C736 /* LiveActivity/BusIslandWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7764889FDA1B55F456CB451E /* LiveActivity/BusIslandWidget.swift */; };
+		7AB787A9938BAE10B81A39BF /* Sources/TransitCore/Protobuf.swift in Sources */ = {isa = PBXBuildFile; fileRef = 726B4E44EB4D8352076B2251 /* Sources/TransitCore/Protobuf.swift */; };
+		A032C90F807CAFD2FF11AE1B /* Config/PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 7CE2160008EAD8B3D099C9FC /* Config/PrivacyInfo.xcprivacy */; };
+		AB93B6733A2A66B7D593FB17 /* App/Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 7A5CCB0147A1F44705D7DBD4 /* App/Assets.xcassets */; };
+		B86500566E56423E3316484A /* Resources/catalog.json in Resources */ = {isa = PBXBuildFile; fileRef = 98295D8107BCABC7BFBBDE94 /* Resources/catalog.json */; };
+		BB27AD7BBFDDAC09C73BE453 /* BusIslandLiveActivity.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = D1FC3980C62A8D20F6C0FFF0 /* BusIslandLiveActivity.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		C1D30B21562B1134BB3CDE4F /* App/RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D52667B18265B03E9ABD04D /* App/RootView.swift */; };
+		CD91BD17485460E0F7398186 /* App/BusIslandApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2AF9901D80A0E3B51C6501F8 /* App/BusIslandApp.swift */; };
+		CE7E7DDE918C13C1B3CF942B /* App/BusMapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B032157C7CE362F066EBD17B /* App/BusMapView.swift */; };
+		D02EF6633D9D470CDACEF36E /* App/TransitStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0465EBFDDF847C248F514FB3 /* App/TransitStore.swift */; };
+		D5984A5432D8F457AE6A66AD /* App/IslandController.swift in Sources */ = {isa = PBXBuildFile; fileRef = B6AD03C98353A5FE1473C502 /* App/IslandController.swift */; };
+		D7EF17DFEB5EE9A971C4539B /* Config/PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 7CE2160008EAD8B3D099C9FC /* Config/PrivacyInfo.xcprivacy */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		D799BAE6088A90139B415FCC /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 98F54143AB4E86B28C3AFEE0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = FAD79F600E79F84B420BD567;
+			remoteInfo = BusIslandLiveActivity;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		CFFF27C96089B93150F3553B /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				BB27AD7BBFDDAC09C73BE453 /* BusIslandLiveActivity.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		0465EBFDDF847C248F514FB3 /* App/TransitStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/TransitStore.swift; sourceTree = "<group>"; };
+		0772FD0BB0F53CB1168DB6B9 /* Shared/BusActivityAttributes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Shared/BusActivityAttributes.swift; sourceTree = "<group>"; };
+		2AF9901D80A0E3B51C6501F8 /* App/BusIslandApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/BusIslandApp.swift; sourceTree = "<group>"; };
+		474FE9671D536A4638AFA62E /* Sources/TransitCore/ArrivalEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/TransitCore/ArrivalEngine.swift; sourceTree = "<group>"; };
+		4E783A9E10D2A8ABA38CD11C /* Bus Island.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Bus Island.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		4F2435CC7765FBB21323B2A6 /* App/AddTrackView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/AddTrackView.swift; sourceTree = "<group>"; };
+		646A36D3D0F68D9DF6EBCBEB /* Config/Widget-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "Config/Widget-Info.plist"; sourceTree = "<group>"; };
+		726B4E44EB4D8352076B2251 /* Sources/TransitCore/Protobuf.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/TransitCore/Protobuf.swift; sourceTree = "<group>"; };
+		7764889FDA1B55F456CB451E /* LiveActivity/BusIslandWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiveActivity/BusIslandWidget.swift; sourceTree = "<group>"; };
+		7953575E987C8F2F60E968AA /* App/Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/Theme.swift; sourceTree = "<group>"; };
+		7A5CCB0147A1F44705D7DBD4 /* App/Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = App/Assets.xcassets; sourceTree = "<group>"; };
+		7CE2160008EAD8B3D099C9FC /* Config/PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Config/PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		82F824932EEC97AA2976EABE /* Config/Push.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Config/Push.entitlements; sourceTree = "<group>"; };
+		8A6E00CEB376EDF0C194A985 /* Sources/TransitCore/Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/TransitCore/Models.swift; sourceTree = "<group>"; };
+		8D52667B18265B03E9ABD04D /* App/RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/RootView.swift; sourceTree = "<group>"; };
+		98295D8107BCABC7BFBBDE94 /* Resources/catalog.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Resources/catalog.json; sourceTree = "<group>"; };
+		AA4ACA445B3FBAF47CDE31AC /* README.md */ = {isa = PBXFileReference; lastKnownFileType = text; path = README.md; sourceTree = "<group>"; };
+		B032157C7CE362F066EBD17B /* App/BusMapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/BusMapView.swift; sourceTree = "<group>"; };
+		B6AD03C98353A5FE1473C502 /* App/IslandController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/IslandController.swift; sourceTree = "<group>"; };
+		D1FC3980C62A8D20F6C0FFF0 /* BusIslandLiveActivity.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = BusIslandLiveActivity.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		E56E49BA23317991582BFD23 /* App/SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/SettingsView.swift; sourceTree = "<group>"; };
+		F8B136C2FFBC6429D3F7E7FF /* Config/App-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "Config/App-Info.plist"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		D5446CB21F2CBDB0C293CFD6 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D6DF2A3A3EEE6F976C5E8082 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		DC76E9F0C0006E8F919E0C51 = {
+			isa = PBXGroup;
+			children = (
+				4F2435CC7765FBB21323B2A6 /* App/AddTrackView.swift */,
+				2AF9901D80A0E3B51C6501F8 /* App/BusIslandApp.swift */,
+				B032157C7CE362F066EBD17B /* App/BusMapView.swift */,
+				B6AD03C98353A5FE1473C502 /* App/IslandController.swift */,
+				8D52667B18265B03E9ABD04D /* App/RootView.swift */,
+				E56E49BA23317991582BFD23 /* App/SettingsView.swift */,
+				7953575E987C8F2F60E968AA /* App/Theme.swift */,
+				0465EBFDDF847C248F514FB3 /* App/TransitStore.swift */,
+				474FE9671D536A4638AFA62E /* Sources/TransitCore/ArrivalEngine.swift */,
+				8A6E00CEB376EDF0C194A985 /* Sources/TransitCore/Models.swift */,
+				726B4E44EB4D8352076B2251 /* Sources/TransitCore/Protobuf.swift */,
+				0772FD0BB0F53CB1168DB6B9 /* Shared/BusActivityAttributes.swift */,
+				7764889FDA1B55F456CB451E /* LiveActivity/BusIslandWidget.swift */,
+				98295D8107BCABC7BFBBDE94 /* Resources/catalog.json */,
+				7A5CCB0147A1F44705D7DBD4 /* App/Assets.xcassets */,
+				7CE2160008EAD8B3D099C9FC /* Config/PrivacyInfo.xcprivacy */,
+				F8B136C2FFBC6429D3F7E7FF /* Config/App-Info.plist */,
+				646A36D3D0F68D9DF6EBCBEB /* Config/Widget-Info.plist */,
+				82F824932EEC97AA2976EABE /* Config/Push.entitlements */,
+				AA4ACA445B3FBAF47CDE31AC /* README.md */,
+				FBDC4F23F93125BBEEAE800C /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		FBDC4F23F93125BBEEAE800C /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				4E783A9E10D2A8ABA38CD11C /* Bus Island.app */,
+				D1FC3980C62A8D20F6C0FFF0 /* BusIslandLiveActivity.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		F75109BEB4DD8800DA6B45F8 /* BusIsland */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BF6B243F84FA915024E66DCC /* Build configuration list for PBXNativeTarget "BusIsland" */;
+			buildPhases = (
+				CF9379A324DA6E53D26EFD80 /* Sources */,
+				D5446CB21F2CBDB0C293CFD6 /* Frameworks */,
+				76E72F44795F5F4E8460D76C /* Resources */,
+				CFFF27C96089B93150F3553B /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A9181351A1FEE60D4A78323F /* PBXTargetDependency */,
+			);
+			name = BusIsland;
+			productName = "Bus Island";
+			productReference = 4E783A9E10D2A8ABA38CD11C /* Bus Island.app */;
+			productType = "com.apple.product-type.application";
+		};
+		FAD79F600E79F84B420BD567 /* BusIslandLiveActivity */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 806BCDA37F5CC1FE56E169CA /* Build configuration list for PBXNativeTarget "BusIslandLiveActivity" */;
+			buildPhases = (
+				D2F1583CBB7E2AA42A133676 /* Sources */,
+				D6DF2A3A3EEE6F976C5E8082 /* Frameworks */,
+				98DF59EABF23F77C1330D8A7 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = BusIslandLiveActivity;
+			productName = BusIslandLiveActivity;
+			productReference = D1FC3980C62A8D20F6C0FFF0 /* BusIslandLiveActivity.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		98F54143AB4E86B28C3AFEE0 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 2720;
+				TargetAttributes = {
+					F75109BEB4DD8800DA6B45F8 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					FAD79F600E79F84B420BD567 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = 4BA304E783CFBB9FA6E56552 /* Build configuration list for PBXProject "BusIsland" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = DC76E9F0C0006E8F919E0C51;
+			productRefGroup = FBDC4F23F93125BBEEAE800C /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				F75109BEB4DD8800DA6B45F8 /* BusIsland */,
+				FAD79F600E79F84B420BD567 /* BusIslandLiveActivity */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		76E72F44795F5F4E8460D76C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B86500566E56423E3316484A /* Resources/catalog.json in Resources */,
+				AB93B6733A2A66B7D593FB17 /* App/Assets.xcassets in Resources */,
+				A032C90F807CAFD2FF11AE1B /* Config/PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		98DF59EABF23F77C1330D8A7 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D7EF17DFEB5EE9A971C4539B /* Config/PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		CF9379A324DA6E53D26EFD80 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5395B6E00F70378A4506B9BB /* App/AddTrackView.swift in Sources */,
+				CD91BD17485460E0F7398186 /* App/BusIslandApp.swift in Sources */,
+				CE7E7DDE918C13C1B3CF942B /* App/BusMapView.swift in Sources */,
+				D5984A5432D8F457AE6A66AD /* App/IslandController.swift in Sources */,
+				C1D30B21562B1134BB3CDE4F /* App/RootView.swift in Sources */,
+				5CF267B0D7DFB1EE7430B58C /* App/SettingsView.swift in Sources */,
+				47B6E1EE393D097953710B4C /* App/Theme.swift in Sources */,
+				D02EF6633D9D470CDACEF36E /* App/TransitStore.swift in Sources */,
+				68F71896762B050C6CC3985B /* Sources/TransitCore/ArrivalEngine.swift in Sources */,
+				6720FF45F2029613BAC093E2 /* Sources/TransitCore/Models.swift in Sources */,
+				7AB787A9938BAE10B81A39BF /* Sources/TransitCore/Protobuf.swift in Sources */,
+				6230555872F64DB56EFC1BED /* Shared/BusActivityAttributes.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D2F1583CBB7E2AA42A133676 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7508613C07D329ACF1C6C736 /* LiveActivity/BusIslandWidget.swift in Sources */,
+				34FD13D9E7BCA8A1C82A8C20 /* Shared/BusActivityAttributes.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		A9181351A1FEE60D4A78323F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = FAD79F600E79F84B420BD567 /* BusIslandLiveActivity */;
+			targetProxy = D799BAE6088A90139B415FCC /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		03FD7327F9CF605CEA3318F8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_IDENTIFIER_PREFIX = com.Frank;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = KB3H9U5TTZ;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		22EC18F991954828351F586E /* Push Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Config/Widget-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(BUNDLE_IDENTIFIER_PREFIX).BusIsland.LiveActivity";
+				PRODUCT_MODULE_NAME = BusIslandLiveActivity;
+				PRODUCT_NAME = BusIslandLiveActivity;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = "Push Debug";
+		};
+		383E6D4FB63B2E13F9906147 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = NO;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Config/App-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(BUNDLE_IDENTIFIER_PREFIX).BusIsland";
+				PRODUCT_MODULE_NAME = BusIsland;
+				PRODUCT_NAME = "Bus Island";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		681A17306D7D86585CE28695 /* Push Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = NO;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CODE_SIGN_ENTITLEMENTS = Config/Push.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Config/App-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(BUNDLE_IDENTIFIER_PREFIX).BusIsland";
+				PRODUCT_MODULE_NAME = BusIsland;
+				PRODUCT_NAME = "Bus Island";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = "Push Debug";
+		};
+		6A522292BDC8D2848215C5E6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = NO;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Config/App-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(BUNDLE_IDENTIFIER_PREFIX).BusIsland";
+				PRODUCT_MODULE_NAME = BusIsland;
+				PRODUCT_NAME = "Bus Island";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		81B728CF229C6BC0A2DA42F3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Config/Widget-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(BUNDLE_IDENTIFIER_PREFIX).BusIsland.LiveActivity";
+				PRODUCT_MODULE_NAME = BusIslandLiveActivity;
+				PRODUCT_NAME = BusIslandLiveActivity;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		B8FED90C62A673A6765A3F86 /* Push Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_IDENTIFIER_PREFIX = com.Frank;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = KB3H9U5TTZ;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = "Push Debug";
+		};
+		DD0C43498AB052EA0800118B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Config/Widget-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(BUNDLE_IDENTIFIER_PREFIX).BusIsland.LiveActivity";
+				PRODUCT_MODULE_NAME = BusIslandLiveActivity;
+				PRODUCT_NAME = BusIslandLiveActivity;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		DFF34D48C0AEC1CD611F6606 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_IDENTIFIER_PREFIX = com.Frank;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = KB3H9U5TTZ;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				ONLY_ACTIVE_ARCH = NO;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		4BA304E783CFBB9FA6E56552 /* Build configuration list for PBXProject "BusIsland" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				03FD7327F9CF605CEA3318F8 /* Debug */,
+				DFF34D48C0AEC1CD611F6606 /* Release */,
+				B8FED90C62A673A6765A3F86 /* Push Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		806BCDA37F5CC1FE56E169CA /* Build configuration list for PBXNativeTarget "BusIslandLiveActivity" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DD0C43498AB052EA0800118B /* Debug */,
+				81B728CF229C6BC0A2DA42F3 /* Release */,
+				22EC18F991954828351F586E /* Push Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		BF6B243F84FA915024E66DCC /* Build configuration list for PBXNativeTarget "BusIsland" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				383E6D4FB63B2E13F9906147 /* Debug */,
+				6A522292BDC8D2848215C5E6 /* Release */,
+				681A17306D7D86585CE28695 /* Push Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 98F54143AB4E86B28C3AFEE0 /* Project object */;
+}
