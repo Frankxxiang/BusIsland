@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <strong>English</strong> · <a href="README.zh-CN.md" lang="zh-CN">简体中文</a>
+  <strong>English</strong> · <a href="README.zh-CN.md" lang="zh-CN">简体中文</a> · <a href="README.es.md" lang="es">Español</a>
 </p>
 
 <p align="center">
@@ -29,7 +29,7 @@
 </p>
 
 > [!IMPORTANT]
-> **Bus Island is in early testing and is not available on the App Store.** I have not yet enrolled in the Apple Developer Program. You are welcome to explore the code, build it locally, and share feedback. The iPhone app and Live Activity extension still need to be built and tested on an iPhone or Simulator; see [validation status](VALIDATION.md).
+> **Bus Island is in early testing and is not available on the App Store.** 
 
 ## Preview
 
@@ -50,7 +50,7 @@
 | Clear arrival status | Distinguish live predictions, scheduled arrivals, and information that needs refreshing. |
 | Optional background updates | Connect a private server for fresh Live Activity updates while the app is in the background. |
 
-## Try it locally
+## Install
 
 Bus Island requires **iOS 17 or later**. The Dynamic Island presentation needs an iPhone with Dynamic Island; other supported iPhones can show the Lock Screen Live Activity.
 
@@ -62,21 +62,13 @@ Follow the [Installation Guide](INSTALLATION_GUIDE.md) for the full setup, signi
 
 ## Why I built this
 
-I started this project because the bus systems around my school and Charlottesville have some shortcomings in how they present information to riders. Finding the right route, stop, and arrival time can take more effort than it should, especially for everyday trips.
+I started this project because the bus systems around Charlottesville have some shortcomings in how they present information to riders. Finding the right route, stop, and arrival time can take more effort than it should, especially for everyday trips.
 
 Bus Island is my attempt to make that experience easier. It presents the same underlying public transit information through a more modern iPhone UI, keeping the routes and stops you use most close at hand. The current version uses CAT's public transit feeds.
 
-## Data and privacy
+## Data Source
 
 Bus Island is an independent personal project. It uses [CAT's public transit data](https://www.charlottesville.gov/1843/GTFS-Data-for-Developers) and is not an official CAT or ETA app. Arrival times are estimates.
-
-There is no analytics, advertising, account signup, or request for your GPS location. The optional background-update server stores the route, stop, label, and session tokens needed to deliver updates; setup and storage details are in the [Installation Guide](INSTALLATION_GUIDE.md).
-
-## Feedback and development
-
-Found a problem or have an idea? [Open an issue](https://github.com/Frankxxiang/BusIsland/issues) with what you expected and what happened. Feedback from local testing is welcome.
-
-For background updates, timetable maintenance, and development checks, see the [Installation Guide](INSTALLATION_GUIDE.md). Completed checks and the remaining iPhone test checklist are in [VALIDATION.md](VALIDATION.md).
 
 ## License
 
