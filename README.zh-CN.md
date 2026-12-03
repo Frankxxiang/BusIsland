@@ -17,13 +17,15 @@
   <img src="https://img.shields.io/badge/iOS-17%2B-142430?labelColor=0B1118&amp;color=C4F5A5" alt="需要 iOS 17 或更新版本">
   <img src="https://img.shields.io/badge/UI-SwiftUI-C4F5A5?labelColor=142430" alt="使用 SwiftUI 构建">
   <img src="https://img.shields.io/badge/Status-Early_testing-C4F5A5?labelColor=142430" alt="处于早期测试阶段">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-C4F5A5?labelColor=142430" alt="开源协议：MIT"></a>
 </p>
 
 <p align="center">
   <a href="#界面预览">界面预览</a> ·
   <a href="#主要功能">主要功能</a> ·
   <a href="INSTALLATION_GUIDE.md">安装指南（英文）</a> ·
-  <a href="https://github.com/Frankxxiang/BusIsland/issues">反馈与问题</a>
+  <a href="https://github.com/Frankxxiang/BusIsland/issues">反馈与问题</a> ·
+  <a href="#开源协议">开源协议</a>
 </p>
 
 > [!IMPORTANT]
@@ -75,3 +77,9 @@ Bus Island 是独立的个人项目，使用 [CAT 的公共交通数据](https:/
 发现问题或有新想法？欢迎[提交 Issue](https://github.com/Frankxxiang/BusIsland/issues)，说明预期行为和实际情况，也欢迎分享本地试用的反馈。
 
 后台更新、时刻表维护和开发检查方法见[安装指南（英文）](INSTALLATION_GUIDE.md)。已完成的检查和待完成的 iPhone 测试清单见[验证记录（英文）](VALIDATION.md)。
+
+## 开源协议
+
+Bus Island 的原创代码和文档采用 [MIT 协议](LICENSE)。你可以使用、修改和分发，包括用于商业用途和闭源项目，但需要保留版权和许可声明。软件按原样提供，不提供担保。
+
+CAT/ETA 公交数据及其衍生数据，包括[内置时刻表](Resources/catalog.json)和[测试用公交数据快照](Tests/TransitCoreTests/Fixtures/)，属于第三方材料，不在本项目 MIT 协议的授权范围内。使用和再分发这些数据须遵守适用的上游条款，详见[数据来源（英文）](INSTALLATION_GUIDE.md#data-sources)。

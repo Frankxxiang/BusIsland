@@ -17,13 +17,15 @@
   <img src="https://img.shields.io/badge/iOS-17%2B-142430?labelColor=0B1118&amp;color=C4F5A5" alt="Requires iOS 17 or later">
   <img src="https://img.shields.io/badge/UI-SwiftUI-C4F5A5?labelColor=142430" alt="Built with SwiftUI">
   <img src="https://img.shields.io/badge/Status-Early_testing-C4F5A5?labelColor=142430" alt="Early testing">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-C4F5A5?labelColor=142430" alt="License: MIT"></a>
 </p>
 
 <p align="center">
   <a href="#preview">Preview</a> ·
   <a href="#features">Features</a> ·
   <a href="INSTALLATION_GUIDE.md">Installation guide</a> ·
-  <a href="https://github.com/Frankxxiang/BusIsland/issues">Feedback &amp; issues</a>
+  <a href="https://github.com/Frankxxiang/BusIsland/issues">Feedback &amp; issues</a> ·
+  <a href="#license">License</a>
 </p>
 
 > [!IMPORTANT]
@@ -75,3 +77,9 @@ There is no analytics, advertising, account signup, or request for your GPS loca
 Found a problem or have an idea? [Open an issue](https://github.com/Frankxxiang/BusIsland/issues) with what you expected and what happened. Feedback from local testing is welcome.
 
 For background updates, timetable maintenance, and development checks, see the [Installation Guide](INSTALLATION_GUIDE.md). Completed checks and the remaining iPhone test checklist are in [VALIDATION.md](VALIDATION.md).
+
+## License
+
+Bus Island's original code and documentation are licensed under the [MIT License](LICENSE). You may use, modify, and distribute them, including commercially and in closed-source projects, provided you retain the copyright and license notices. The software is provided without warranty.
+
+CAT/ETA transit feeds and derived data, including the [bundled catalog](Resources/catalog.json) and [recorded test feeds](Tests/TransitCoreTests/Fixtures/), are third-party materials and are not covered by this MIT license. Their use and redistribution are subject to applicable upstream terms; see [Data sources](INSTALLATION_GUIDE.md#data-sources).
